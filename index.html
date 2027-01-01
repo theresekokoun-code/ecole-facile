@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉCOLE FACILE</title>
+<style>
+body{font-family:Arial;margin:0;background:#f1f5f9;color:#172554}
+header{background:#14532d;color:white;padding:25px;text-align:center}
+main{padding:18px}
+section{background:white;padding:18px;margin:15px 0;border-radius:12px}
+button{background:#15803d;color:white;border:0;padding:12px;border-radius:8px}
+input{padding:10px;width:90%;margin:8px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>ÉCOLE FACILE</h1>
+<p>Apprendre devient plus facile !</p>
+</header>
+<main>
+<section>
+<h2>Bienvenue au collège !</h2>
+<p>Révise tes cours et prépare ton BEPC.</p>
+</section>
+<section>
+<h2>Nos matières</h2>
+<p>Mathématiques</p>
+<p>Français</p>
+<p>Physique-Chimie</p>
+<p>SVT</p>
+<p>Histoire-Géographie</p>
+<p>Anglais</p>
+</section>
+<section>
+<h2>Calculer ma moyenne</h2>
+<input id="total" type="number" placeholder="Somme des notes">
+<input id="nombre" type="number" placeholder="Nombre de notes">
+<button onclick="calculer()">Calculer</button>
+<p id="resultat"></p>
+</section>
+<section>
+<h2>Préparation BEPC</h2>
+<p>Des cours et des exercices corrigés pour réussir.</p>
+</section>
+</main>
+<script>
+function calculer(){
+let t=Number(document.getElementById('total').value);
+let n=Number(document.getElementById('nombre').value);
+document.getElementById('resultat').textContent=
+n>0?'Ta moyenne est : '+(t/n).toFixed(2):'Entre un nombre valide.';
+}
+</script>
+</body>
+</html>
